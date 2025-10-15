@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Image Showcase</title>
+  <style>
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #f3f8ff;
+  font-family: Arial, sans-serif;
+}
+
+.showcase {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 10px;
+  width: 90%;
+  max-width: 1000px;
+}
+
+
+.left-images {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.left-images img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+}
+
+.left-images img:hover {
+  transform: scale(1.05);
+}
+
+.right-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+}
+
+.right-image img:hover {
+  transform: scale(1.03);
+}
+
+
+@media (max-width: 768px) {
+  .showcase {
+    grid-template-columns: 1fr;
+  }
+
+  .left-images {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .right-image {
+    order: -1; 
+  }
+}
+
+@media (max-width: 500px) {
+  .left-images {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .showcase {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+
+  .left-images img,
+  .right-image img {
+    height: auto;
+    border-radius: 6px;
+  }
+
+  /* Make all images equal size */
+  .showcase {
+    gap: 8px;
+  }
+
+  .showcase img {
+    width: 100%;
+  }
+
+  .left-images,
+  .right-image {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+  }
+}
+
+  </style>
+</head>
+<body>
+  <div class="showcase">
+    <div class="left-images">
+      <img src="images/photo-1509869175650-a1d97972541a.avif" alt="Small Image 1">
+      <img src="images/photo-1509869175650-a1d97972541a.avif" alt="Small Image 2">
+      <img src="images/photo-1509869175650-a1d97972541a.avif" alt="Small Image 3">
+      <img src="images/photo-1509869175650-a1d97972541a.avif" alt="Small Image 4">
+    </div>
+
+    <div class="right-image">
+      <img src="images/photo-1509869175650-a1d97972541a.avif" alt="Large Image">
+    </div>
+  </div>
+</body>
+</html>
