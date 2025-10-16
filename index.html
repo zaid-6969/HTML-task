@@ -9,18 +9,25 @@
 </head>
 
 <body>
-   <nav class="navbar">
-        <div class="logo">
-            <img src="images/picture-removebg-preview.png" alt="">
-            <h2>Hum Education</h2>
-        </div>
-        <ul>
-            <li>Home</li>
-            <li>Live Demo</li>
-            <li>Demo Blocks</li>
-            <button class="f">Buy Now</button>
-        </ul>
-    </nav>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <img src="images/picture-removebg-preview.png" alt="Logo">
+                <h1>Hum Academy</h1>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
     <div class="main">
         <h1>Investing in Knowledge</h1>
         <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Blanditiis rerum autem deserunt, corporis veritatis
@@ -42,7 +49,7 @@
         <div class="sh">
             <img src="images/picture-removebg-preview.png" alt="">
         </div>
-    </div> 
+    </div>
     <div class="third">
         <div class="fh">
             <img src="images/photo-1574660430686-b2a255cfce68.avif" alt="">
@@ -285,6 +292,19 @@
     <footer>
         <p>© 2025 Course Platform. All rights reserved.</p>
     </footer>
+
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('navLinks');
+
+
+        function toggleMenu() {
+            navLinks.classList.toggle('show');
+        }
+
+
+        hamburger.addEventListener('click', toggleMenu);
+    </script>
 </body>
 
 </html>
